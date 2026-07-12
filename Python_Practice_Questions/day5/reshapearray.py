@@ -1,0 +1,7 @@
+import numpy as np
+
+array = np.array([1, 2, 3, 4, 5, 6])
+
+new_array = array.reshape(2, 3)
+
+print(new_array)
